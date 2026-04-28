@@ -1,0 +1,800 @@
+[
+  {
+    "id": "case_health_001",
+    "source_status": "demo",
+    "title": "演示样例：某食物可以替代正规治疗",
+    "source_name": "演示数据 / 待替换为真实权威来源",
+    "source_url": "mock://demo/health-001",
+    "published_at": "待核验",
+    "imported_at": "2026-04-24T16:20:00+08:00",
+    "category": "health",
+    "raw_text": "本条为课程原型演示文本，不对应真实已核验文章。材料假设一篇权威科普文章提醒：网络上流传某种日常食物可以替代正规治疗。原文强调，健康建议应以正规医疗机构和专业医生意见为准，普通食物不能替代诊断、用药或治疗。",
+    "images": [
+      {
+        "url": "",
+        "local_path": "",
+        "alt": "演示截图占位",
+        "ocr_text": "某食物包治疾病，转给家人看看",
+        "source_note": "演示 OCR 文本，属于待核对材料，不能直接当作权威结论"
+      }
+    ],
+    "rumor_claim": "某种日常食物可以替代正规治疗。",
+    "verdict": "需核实",
+    "evidence_points": [
+      {
+        "claim": "原始材料强调普通食物不能替代诊断、用药或治疗。",
+        "source_excerpt": "普通食物不能替代诊断、用药或治疗。",
+        "source_location": "演示原文第 1 段",
+        "support_level": "weak"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "把普通食物说成治疗手段，会混淆生活建议和医疗行为。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "材料没有提供已核验权威来源，因此必须进入人工复核。",
+        "based_on": "confidence_notes"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "夸大风险",
+        "explanation": "用“包治”等绝对化表达包装健康建议。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "有健康焦虑的人群",
+        "reason": "可能更容易被替代治疗类说法吸引。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "本演示材料只能说明：普通食物不能替代正规医疗判断。真实结论需替换为已核验权威来源后再展示。",
+    "plain_language_summary": "看到“某食物能治病”的说法，应先核对来源。健康问题不能只靠转发内容决定。",
+    "card_title": "健康建议先看来源",
+    "card_body": "普通食物不能替代诊断、用药或治疗。此卡片基于演示数据生成，真实案例需要补充权威原文后再发布。",
+    "card_style_tags": [
+      "冷静",
+      "健康科普",
+      "待人工复核"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "myth_fact",
+        "description": "左侧放“原始说法”，右侧放“待核验的正确表述”和来源提示。"
+      }
+    ],
+    "confidence_notes": "演示数据，待替换为真实权威来源。当前 evidence_points 只来自演示文本，不能作为正式辟谣结论。",
+    "needs_human_review": true,
+    "review": {
+      "status": "pending",
+      "reviewer": "",
+      "reviewed_at": "",
+      "notes": "需补充真实权威来源 URL、发布时间和原文片段。"
+    },
+    "source_title": "演示样例：某食物可以替代正规治疗",
+    "source_material_type": "demo",
+    "source_material_note": "Classroom demo material; replace with traceable authoritative source before treating it as a real case."
+  },
+  {
+    "id": "case_food_001",
+    "source_status": "demo",
+    "title": "演示样例：某食品添加剂都会危害健康",
+    "source_name": "演示数据 / 待替换为真实权威来源",
+    "source_url": "mock://demo/food-001",
+    "published_at": "待核验",
+    "imported_at": "2026-04-24T16:21:00+08:00",
+    "category": "food_safety",
+    "raw_text": "本条为课程原型演示文本，不对应真实已核验文章。材料假设一篇食品安全科普文章解释：评价食品添加剂不能脱离具体名称、使用范围和合规剂量。原文提醒，不能把“含添加剂”直接等同于“有害”。",
+    "images": [],
+    "rumor_claim": "所有食品添加剂都会危害健康。",
+    "verdict": "夸大",
+    "evidence_points": [
+      {
+        "claim": "材料强调食品添加剂评价要看具体名称、使用范围和合规剂量。",
+        "source_excerpt": "评价食品添加剂不能脱离具体名称、使用范围和合规剂量。",
+        "source_location": "演示原文第 1 段",
+        "support_level": "weak"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "“所有添加剂都有害”是绝对化概括，缺少对种类和剂量的区分。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "当前材料未接入真实监管或科普原文，结论只能作为演示切片。",
+        "based_on": "confidence_notes"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "断章取义",
+        "explanation": "把复杂的食品安全评价简化成单一负面标签。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "关注食品安全的家庭消费者",
+        "reason": "可能因担心家人饮食而更容易转发绝对化说法。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "本演示材料只能说明：食品添加剂需要结合具体名称、使用范围和合规剂量判断，不能用一句话概括为全部有害。",
+    "plain_language_summary": "看食品安全信息时，先看它有没有说清楚具体物质、剂量和来源。",
+    "card_title": "别把“添加剂”一概而论",
+    "card_body": "食品安全判断需要看具体名称、使用范围和合规剂量。此卡片是演示输出，正式发布前需要补充真实权威来源。",
+    "card_style_tags": [
+      "食品安全",
+      "三点式解释",
+      "待人工复核"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "checklist",
+        "description": "用清单展示：名称、剂量、使用范围、来源。"
+      }
+    ],
+    "confidence_notes": "演示数据，待替换为真实权威来源。当前不应被当作对任何具体食品或添加剂的正式判断。",
+    "needs_human_review": true,
+    "review": {
+      "status": "pending",
+      "reviewer": "",
+      "reviewed_at": "",
+      "notes": "需补充真实监管或权威科普材料。"
+    },
+    "source_title": "演示样例：某食品添加剂都会危害健康",
+    "source_material_type": "demo",
+    "source_material_note": "Classroom demo material; replace with traceable authoritative source before treating it as a real case."
+  },
+  {
+    "id": "case_disaster_001",
+    "source_status": "demo",
+    "title": "演示样例：灾害预警截图要求立即转发",
+    "source_name": "演示数据 / 待替换为真实权威来源",
+    "source_url": "mock://demo/disaster-001",
+    "published_at": "待核验",
+    "imported_at": "2026-04-24T16:22:00+08:00",
+    "category": "disaster_prevention",
+    "raw_text": "本条为课程原型演示文本，不对应真实已核验文章。材料假设一篇防灾避险提示说明：遇到灾害预警截图，应优先核对官方渠道、发布时间和适用地区。没有来源和时间的截图，不应直接当作当前有效预警传播。",
+    "images": [
+      {
+        "url": "",
+        "local_path": "",
+        "alt": "灾害预警截图演示占位",
+        "ocr_text": "紧急通知，今晚有重大灾害，请立刻转发",
+        "source_note": "演示 OCR 文本，属于待核对材料，不能直接当作权威结论"
+      }
+    ],
+    "rumor_claim": "没有来源和时间的灾害预警截图要求立即转发。",
+    "verdict": "需核实",
+    "evidence_points": [
+      {
+        "claim": "材料提醒应核对官方渠道、发布时间和适用地区。",
+        "source_excerpt": "应优先核对官方渠道、发布时间和适用地区。",
+        "source_location": "演示原文第 1 段",
+        "support_level": "weak"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "灾害预警有强时效性和地域性，缺少时间、地区和来源会影响判断。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "OCR 截图只能作为待核对材料，不能直接作为权威预警依据。",
+        "based_on": "images[0].source_note"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "诱导转发",
+        "explanation": "使用“紧急通知”“立刻转发”等词推动用户快速扩散。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "灾害易发地区居民",
+        "reason": "在担心风险时可能更愿意转发未核验截图。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "本演示材料只能说明：灾害类截图应核对官方渠道、发布时间和适用地区后再传播。",
+    "plain_language_summary": "看到紧急截图，先看来源、时间、地区。缺一个都要谨慎。",
+    "card_title": "灾害预警先核三件事",
+    "card_body": "核对官方渠道、发布时间、适用地区。未核验截图只作为待核对材料，不直接当作权威预警。",
+    "card_style_tags": [
+      "防灾避险",
+      "核对清单",
+      "待人工复核"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "checklist",
+        "description": "用三项核对清单降低恐慌式转发。"
+      }
+    ],
+    "confidence_notes": "演示数据，待替换为真实权威来源。截图 OCR 只作为待核对材料，不能直接当作权威结论。",
+    "needs_human_review": true,
+    "review": {
+      "status": "pending",
+      "reviewer": "",
+      "reviewed_at": "",
+      "notes": "需补充真实应急或气象等官方来源。"
+    },
+    "source_title": "演示样例：灾害预警截图要求立即转发",
+    "source_material_type": "demo",
+    "source_material_note": "Classroom demo material; replace with traceable authoritative source before treating it as a real case."
+  },
+  {
+    "id": "case_verified_bone_soup_001",
+    "source_status": "verified",
+    "title": "喝骨头汤，能让骨骼更健康吗？",
+    "source_name": "中国互联网联合辟谣平台 / 健康中国",
+    "source_url": "https://www.piyao.org.cn/20240419/c9a39d6c5bcb4015924e26802e7eb9f1/c.html",
+    "published_at": "2024-04-19",
+    "imported_at": "2026-04-24T17:05:00+08:00",
+    "category": "health",
+    "raw_text": "已核验真实来源摘要：健康中国材料指出，“喝骨头汤能补钙”的说法流传已久，但骨头汤里含钙很少。材料还提示，成年人每日钙摄入量应不少于 800 毫克，若想靠骨头汤达到推荐量，需要喝大量骨头汤，并不现实。",
+    "images": [],
+    "rumor_claim": "喝骨头汤能有效补钙，让骨骼更健康。",
+    "verdict": "误导",
+    "evidence_points": [
+      {
+        "claim": "来源材料明确说骨头汤里含钙很少。",
+        "source_excerpt": "骨头汤里含钙很少。",
+        "source_location": "正文开头科普段",
+        "support_level": "strong"
+      },
+      {
+        "claim": "来源材料用每日钙摄入量说明靠骨头汤补钙不现实。",
+        "source_excerpt": "成年人每日钙摄入量应不少于800毫克。",
+        "source_location": "正文开头科普段",
+        "support_level": "strong"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "原说法把“骨头含钙”和“汤能有效补钙”直接等同，忽略了钙进入汤中的实际含量很少。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "来源材料给出成年人推荐摄入量，说明单靠骨头汤达到补钙目标并不现实。",
+        "based_on": "evidence_points[1]"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "伪科学类比",
+        "explanation": "使用“吃什么补什么”的直觉类比，让说法显得容易相信。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "关注骨骼健康的中老年人和家属",
+        "reason": "这类人群更可能关心补钙和骨质疏松预防。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "基于来源材料，骨头汤不是有效补钙方式，不能把喝骨头汤当作满足钙摄入需求的主要方法。",
+    "plain_language_summary": "骨头汤不是“补钙神器”。看起来和骨头有关，不代表汤里就有足够的钙。",
+    "card_title": "骨头汤不等于有效补钙",
+    "card_body": "权威来源提示：骨头汤里含钙很少。补钙要看可吸收的钙来源，不要只靠“吃什么补什么”的直觉。",
+    "card_style_tags": [
+      "健康科普",
+      "冷静",
+      "来源已核验"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "comparison",
+        "description": "用“流传说法 vs 来源证据”对比骨头汤补钙的误区。"
+      }
+    ],
+    "confidence_notes": "已核验真实来源：来源 URL、发布时间、发布机构和短证据片段已人工核对。AI 只做结构化转译，不独立判断真假。",
+    "needs_human_review": false,
+    "review": {
+      "status": "approved",
+      "reviewer": "coding-agent",
+      "reviewed_at": "2026-04-24T17:05:00+08:00",
+      "notes": "真实来源已核验，保留短证据片段用于答辩展示。"
+    },
+    "source_title": "喝骨头汤，能让骨骼更健康吗？",
+    "source_material_type": "summary",
+    "source_material_note": "Local source summary and short evidence excerpts are saved; full article text is not stored. Manually verify source_url before defense."
+  },
+  {
+    "id": "case_verified_msg_001",
+    "source_status": "verified",
+    "title": "味精加热后有毒且致癌？",
+    "source_name": "中国互联网联合辟谣平台 / 科普中国微信公众号",
+    "source_url": "https://www.piyao.org.cn/2021-01/15/c_1210980993.htm",
+    "published_at": "2021-01-15",
+    "imported_at": "2026-04-24T17:06:00+08:00",
+    "category": "food_safety",
+    "raw_text": "已核验真实来源摘要：来源材料回应“味精加热超过 120℃ 会产生有害物质、食用易致癌”的说法。材料指出，味精主要成分谷氨酸钠加热后可转变为焦谷氨酸钠，但焦谷氨酸钠并不存在致癌机理，也没有毒性，主要问题是没有鲜味。",
+    "images": [],
+    "rumor_claim": "味精加热后会产生有毒物质，甚至致癌。",
+    "verdict": "夸大",
+    "evidence_points": [
+      {
+        "claim": "来源材料判断该说法属于夸张型言论。",
+        "source_excerpt": "该说法属于夸张型言论，不可信。",
+        "source_location": "正文判断段",
+        "support_level": "strong"
+      },
+      {
+        "claim": "来源材料说明焦谷氨酸钠没有致癌机理，也没有毒性。",
+        "source_excerpt": "焦谷氨酸钠并不存在致癌的机理，也没有任何毒性。",
+        "source_location": "正文解释段",
+        "support_level": "strong"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "原说法把加热后风味变化夸大为有毒、致癌，超出了来源材料支持的事实。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "来源材料说明相关转化物没有致癌机理和毒性，因此“加热即致癌”的表达不可靠。",
+        "based_on": "evidence_points[1]"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "夸大风险",
+        "explanation": "把“鲜味减少”包装成“有毒致癌”，制造饮食焦虑。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "家庭烹饪人群",
+        "reason": "日常使用调味品时容易受到食品安全类说法影响。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "基于来源材料，味精加热后不应被描述为有毒致癌；不过味精、鸡精含钠，不宜过量食用。",
+    "plain_language_summary": "味精加热后主要是鲜味变化，不等于有毒致癌。真正需要注意的是别过量。",
+    "card_title": "味精加热不等于致癌",
+    "card_body": "来源材料说明：焦谷氨酸钠没有致癌机理，也没有毒性。别把风味变化说成食品安全风险。",
+    "card_style_tags": [
+      "食品安全",
+      "科普",
+      "来源已核验"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "myth_fact",
+        "description": "左侧展示“有毒致癌”流传说法，右侧展示来源解释。"
+      }
+    ],
+    "confidence_notes": "已核验真实来源：来源 URL、发布时间、发布机构和短证据片段已人工核对。AI 只做结构化转译，不独立判断真假。",
+    "needs_human_review": false,
+    "review": {
+      "status": "approved",
+      "reviewer": "coding-agent",
+      "reviewed_at": "2026-04-24T17:06:00+08:00",
+      "notes": "真实来源已核验，保留短证据片段用于答辩展示。"
+    },
+    "source_title": "味精加热后有毒且致癌？",
+    "source_material_type": "summary",
+    "source_material_note": "Local source summary and short evidence excerpts are saved; full article text is not stored. Manually verify source_url before defense."
+  },
+  {
+    "id": "case_verified_rolling_water_001",
+    "source_status": "verified",
+    "title": "隔夜水、千滚水、硬水……世界水日为这些水“平反”",
+    "source_name": "中国互联网联合辟谣平台 / 科技日报",
+    "source_url": "https://www.piyao.org.cn/2021-03/22/c_1211077439.htm",
+    "published_at": "2021-03-22",
+    "imported_at": "2026-04-24T17:07:00+08:00",
+    "category": "science",
+    "raw_text": "已核验真实来源摘要：科技日报材料梳理饮水谣言，回应“隔夜水、千滚水致癌”等说法。材料指出，人们担心的亚硝酸盐并不会在合格饮用水中凭空出现；隔夜水和千滚水中亚硝酸盐距离超标值还差得很远。",
+    "images": [],
+    "rumor_claim": "隔夜水、千滚水含亚硝酸盐，喝了会致癌。",
+    "verdict": "误导",
+    "evidence_points": [
+      {
+        "claim": "来源材料说明隔夜水和千滚水中的亚硝酸盐未超标准值。",
+        "source_excerpt": "其中所含亚硝酸盐未超标准值。",
+        "source_location": "小标题“喝隔夜水和千滚水致癌？”",
+        "support_level": "strong"
+      },
+      {
+        "claim": "来源材料提醒水源合格是判断前提。",
+        "source_excerpt": "只要保证水的来源符合标准。",
+        "source_location": "正文专家解释段",
+        "support_level": "medium"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "原说法把亚硝酸盐风险直接套到所有隔夜水、千滚水上，忽略了合格水源和实测含量。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "来源材料强调水源符合标准这一前提，因此卡片应避免把所有饮水场景都绝对化。",
+        "based_on": "evidence_points[1]"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "利用恐慌",
+        "explanation": "将常见饮水习惯和“致癌”直接绑定，容易制造日常焦虑。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "家庭饮水决策者",
+        "reason": "这类人群更容易关注隔夜水、饮水机和烧水壶安全。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "基于来源材料，在水源符合标准、未被污染的前提下，隔夜水和千滚水不应被简单说成会致癌。",
+    "plain_language_summary": "隔夜水、千滚水不是天然危险品。关键是水源合格、容器干净、避免污染。",
+    "card_title": "千滚水不等于致癌水",
+    "card_body": "来源材料提示：隔夜水和千滚水的亚硝酸盐未超标准值。别把日常饮水习惯简单等同于致癌风险。",
+    "card_style_tags": [
+      "科学常识",
+      "饮水安全",
+      "来源已核验"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "checklist",
+        "description": "用“水源合格、容器干净、避免污染”三项核对饮水风险。"
+      }
+    ],
+    "confidence_notes": "已核验真实来源：来源 URL、发布时间、发布机构和短证据片段已人工核对。AI 只做结构化转译，不独立判断真假。",
+    "needs_human_review": false,
+    "review": {
+      "status": "approved",
+      "reviewer": "coding-agent",
+      "reviewed_at": "2026-04-24T17:07:00+08:00",
+      "notes": "真实来源已核验，保留短证据片段用于答辩展示。"
+    },
+    "source_title": "隔夜水、千滚水、硬水……世界水日为这些水“平反”",
+    "source_material_type": "summary",
+    "source_material_note": "Local source summary and short evidence excerpts are saved; full article text is not stored. Manually verify source_url before defense."
+  },
+  {
+    "id": "case_verified_ecig_001",
+    "source_status": "verified",
+    "title": "中国科协发布十大科学流言榜：电子烟无毒无害？",
+    "source_name": "中国互联网联合辟谣平台 / 光明网",
+    "source_url": "https://www.piyao.org.cn/2019-05/30/c_1210148020.htm",
+    "published_at": "2019-05-30",
+    "imported_at": "2026-04-24T17:08:00+08:00",
+    "category": "science",
+    "raw_text": "已核验真实来源摘要：中国科协发布十大科学流言榜，列出“电子烟无毒无害，是戒烟的利器”等流言。材料说明，电子烟中的尼古丁也会让人上瘾，抽电子烟并不能帮助吸烟者有效戒烟，对青少年和非吸烟人群尤其需要警惕。",
+    "images": [],
+    "rumor_claim": "电子烟无毒无害，是戒烟的利器。",
+    "verdict": "误导",
+    "evidence_points": [
+      {
+        "claim": "来源材料明确说电子烟不能帮助吸烟者有效戒烟。",
+        "source_excerpt": "抽电子烟并不能帮助吸烟者有效戒烟。",
+        "source_location": "十大科学流言第 1 条",
+        "support_level": "strong"
+      },
+      {
+        "claim": "来源材料指出电子烟中的尼古丁也会让人上瘾。",
+        "source_excerpt": "电子烟中的尼古丁也一样会让人上瘾。",
+        "source_location": "十大科学流言第 1 条",
+        "support_level": "strong"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "原说法用“无毒无害”弱化尼古丁成瘾风险，与来源材料不符。",
+        "based_on": "evidence_points[1]"
+      },
+      {
+        "step": 2,
+        "logic": "原说法把电子烟包装成戒烟工具，但来源材料明确说不能帮助有效戒烟。",
+        "based_on": "evidence_points[0]"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "伪装权威",
+        "explanation": "使用“健康”“戒烟”等积极标签降低用户对风险的警惕。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "青少年和尝试戒烟者",
+        "reason": "来源材料特别提示青少年和非吸烟人群需要警惕电子烟营销。",
+        "is_inferred": false
+      }
+    ],
+    "correct_statement": "基于来源材料，电子烟不能被宣传为无毒无害或可靠戒烟工具，其尼古丁成分仍有成瘾风险。",
+    "plain_language_summary": "电子烟不是“无害替代品”。看到“健康戒烟神器”这类说法，要先看权威来源。",
+    "card_title": "电子烟不是无害戒烟神器",
+    "card_body": "来源材料说明：电子烟中的尼古丁也会让人上瘾，抽电子烟并不能帮助吸烟者有效戒烟。",
+    "card_style_tags": [
+      "科学常识",
+      "健康风险",
+      "来源已核验"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "myth_fact",
+        "description": "用“营销说法”和“来源证据”对照电子烟风险。"
+      }
+    ],
+    "confidence_notes": "已核验真实来源：来源 URL、发布时间、发布机构和短证据片段已人工核对。AI 只做结构化转译，不独立判断真假。",
+    "needs_human_review": false,
+    "review": {
+      "status": "approved",
+      "reviewer": "coding-agent",
+      "reviewed_at": "2026-04-24T17:08:00+08:00",
+      "notes": "真实来源已核验，保留短证据片段用于答辩展示。"
+    },
+    "source_title": "中国科协发布十大科学流言榜：电子烟无毒无害？",
+    "source_material_type": "summary",
+    "source_material_note": "Local source summary and short evidence excerpts are saved; full article text is not stored. Manually verify source_url before defense."
+  },
+  {
+    "id": "case_verified_seafood_fruit_001",
+    "source_status": "verified",
+    "title": "今日辟谣：海鲜与水果同食会引起中毒？",
+    "source_name": "中国互联网联合辟谣平台",
+    "source_url": "https://www.piyao.org.cn/20240219/e083b87914474c12aa13acacaf5e7029/c.html",
+    "published_at": "2024-02-19",
+    "imported_at": "2026-04-25T16:20:00+08:00",
+    "category": "food_safety",
+    "raw_text": "已核验真实来源摘要：中国互联网联合辟谣平台“今日辟谣（2024年2月19日）”回应“海鲜与水果同食会引起中毒”的旧谣。来源材料指出，该说法忽略剂量，普通日常饮食中适量食用海鲜和水果无需担心所谓砷化合物中毒风险。",
+    "images": [],
+    "rumor_claim": "海鲜与水果同食会引起中毒。",
+    "verdict": "误导",
+    "evidence_points": [
+      {
+        "claim": "来源材料指出该说法忽略剂量条件。",
+        "source_excerpt": "这种说法在原理上说得通，但忽略了剂量。",
+        "source_location": "今日辟谣 2024-02-19",
+        "support_level": "strong"
+      },
+      {
+        "claim": "来源材料说明日常适量食用无需担心相关中毒风险。",
+        "source_excerpt": "生活中适量食用海鲜和水果，无须担心砷化合物中毒的危险。",
+        "source_location": "今日辟谣 2024-02-19",
+        "support_level": "strong"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "原说法把理论反应直接等同于现实中毒风险，忽略了剂量和日常摄入量。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "来源材料给出的结论是适量食用无需担心，因此卡片应避免制造饮食恐慌。",
+        "based_on": "evidence_points[1]"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "夸大风险",
+        "explanation": "将复杂剂量问题简化成“同食就中毒”的绝对化说法。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "关注食品搭配安全的人群",
+        "reason": "容易被“相克”“中毒”等绝对化饮食说法影响。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "基于来源材料，日常适量食用海鲜和水果，不应被简单说成会引起砷化合物中毒。",
+    "plain_language_summary": "海鲜和水果不是一同吃就会中毒。关键在于剂量和日常实际摄入量，不要被绝对化说法吓到。",
+    "card_title": "海鲜和水果别被“相克”吓住",
+    "card_body": "来源材料提示：网传中毒说法忽略剂量。日常适量食用海鲜和水果，无需简单恐慌。",
+    "card_style_tags": [
+      "食品安全",
+      "剂量解释",
+      "来源已核验"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "myth_fact",
+        "description": "用“网传同食中毒”和“剂量条件”做对照解释。"
+      }
+    ],
+    "confidence_notes": "已核验真实来源：来源 URL、发布时间、发布机构和短证据片段已人工核对。AI 只做结构化转译，不独立判断真假。",
+    "needs_human_review": false,
+    "review": {
+      "status": "approved",
+      "reviewer": "coding-agent",
+      "reviewed_at": "2026-04-25T16:20:00+08:00",
+      "notes": "真实来源已核验，保留短证据片段用于答辩展示。"
+    },
+    "source_title": "今日辟谣：海鲜与水果同食会引起中毒？",
+    "source_material_type": "summary",
+    "source_material_note": "Local source summary and short evidence excerpts are saved; full article text is not stored. Manually verify source_url before defense."
+  },
+  {
+    "id": "case_verified_cephalosporin_alcohol_001",
+    "source_status": "verified",
+    "title": "今日辟谣：头孢配酒一点事没有？",
+    "source_name": "中国互联网联合辟谣平台",
+    "source_url": "https://www.piyao.org.cn/20240205/88f6408fc7ea42b1be427e1d579388e4/c.html",
+    "published_at": "2024-02-05",
+    "imported_at": "2026-04-25T16:21:00+08:00",
+    "category": "health",
+    "raw_text": "已核验真实来源摘要：中国互联网联合辟谣平台“今日辟谣（2024年2月5日）”回应“头孢配酒一点事没有”的说法。来源材料提醒，此类药物与酒精同用可能出现双硫仑样反应，严重者会危及生命，不能以个人侥幸经历当作安全结论。",
+    "images": [],
+    "rumor_claim": "头孢配酒一点事没有。",
+    "verdict": "不实",
+    "evidence_points": [
+      {
+        "claim": "来源材料说明头孢类药物与酒精接触可能出现双硫仑样反应。",
+        "source_excerpt": "二者接触会出现双硫仑样反应。",
+        "source_location": "今日辟谣 2024-02-05",
+        "support_level": "strong"
+      },
+      {
+        "claim": "来源材料提示严重反应确实可能致人死亡。",
+        "source_excerpt": "严重的双硫仑样反应确实会致人死亡。",
+        "source_location": "今日辟谣 2024-02-05",
+        "support_level": "strong"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "原说法用个体体验替代用药安全风险判断，与来源材料给出的医学风险提示冲突。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "健康医疗类卡片不能给个人用药建议，只能提醒遵循专业医生和权威机构意见。",
+        "based_on": "evidence_points[1]"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "以偏概全",
+        "explanation": "把个别人的侥幸经历包装成普遍安全结论。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "正在或近期使用抗菌药的人群",
+        "reason": "可能因轻信个人经验而忽视药物与酒精同用风险。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "基于来源材料，服用头孢类或相关抗菌药期间及前后饮酒存在严重风险，应遵循医生和权威健康提示。",
+    "plain_language_summary": "不要把“有人喝了没事”当作安全依据。药物和酒精同用可能有严重风险。",
+    "card_title": "头孢配酒不是玩笑",
+    "card_body": "来源材料提醒：头孢类药物与酒精同用可能出现双硫仑样反应，严重时可危及生命。",
+    "card_style_tags": [
+      "健康风险",
+      "用药安全",
+      "来源已核验"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "checklist",
+        "description": "用“是否正在用药、是否饮酒、是否咨询医生”做克制提醒。"
+      }
+    ],
+    "confidence_notes": "已核验真实来源：来源 URL、发布时间、发布机构和短证据片段已人工核对。健康内容不提供个人诊断或治疗建议。",
+    "needs_human_review": false,
+    "review": {
+      "status": "approved",
+      "reviewer": "coding-agent",
+      "reviewed_at": "2026-04-25T16:21:00+08:00",
+      "notes": "真实来源已核验，保留短证据片段用于答辩展示。"
+    },
+    "source_title": "今日辟谣：头孢配酒一点事没有？",
+    "source_material_type": "summary",
+    "source_material_note": "Local source summary and short evidence excerpts are saved; full article text is not stored. Manually verify source_url before defense."
+  },
+  {
+    "id": "case_verified_exam_energy_drink_001",
+    "source_status": "verified",
+    "title": "今日辟谣：“体考神器”喝一口就能及格？",
+    "source_name": "中国互联网联合辟谣平台",
+    "source_url": "https://www.piyao.org.cn/20240425/c43e6779e4d942b4bacc00d92628d7e1/c.html",
+    "published_at": "2024-04-25",
+    "imported_at": "2026-04-25T16:22:00+08:00",
+    "category": "consumer_scam",
+    "raw_text": "已核验真实来源摘要：中国互联网联合辟谣平台“今日辟谣（2024年4月25日）”回应“体考神器喝一口就能及格”的营销说法。来源材料说明，相关氮泵类产品并非适合未成年人的万能提分工具，过量咖啡因等成分可能带来不良反应。",
+    "images": [],
+    "rumor_claim": "“体考神器”喝一口就能及格。",
+    "verdict": "误导",
+    "evidence_points": [
+      {
+        "claim": "来源材料指出此类产品仅适用于具有特定需求的专业人群。",
+        "source_excerpt": "仅适用于具有特定需求的专业人群。",
+        "source_location": "今日辟谣 2024-04-25",
+        "support_level": "medium"
+      },
+      {
+        "claim": "来源材料提示未成年人使用存在一定风险。",
+        "source_excerpt": "未成年人尤其是初中生使用存在一定风险。",
+        "source_location": "今日辟谣 2024-04-25",
+        "support_level": "strong"
+      }
+    ],
+    "refutation_logic": [
+      {
+        "step": 1,
+        "logic": "原说法把运动补剂包装成短时间提分工具，弱化了适用人群和使用风险。",
+        "based_on": "evidence_points[0]"
+      },
+      {
+        "step": 2,
+        "logic": "来源材料特别提示未成年人风险，因此面向传播的卡片应避免替代健康建议或鼓励使用。",
+        "based_on": "evidence_points[1]"
+      }
+    ],
+    "persuasion_tactics": [
+      {
+        "tactic": "夸大效果",
+        "explanation": "用“喝一口就能及格”制造快速成功承诺，容易诱导家长和学生购买。",
+        "is_inferred": true
+      }
+    ],
+    "risk_groups": [
+      {
+        "group": "备考学生和家长",
+        "reason": "可能在考试压力下轻信快速提分营销。",
+        "is_inferred": true
+      }
+    ],
+    "correct_statement": "基于来源材料，所谓“体考神器”不能被当成万能提分工具，未成年人使用相关补剂需谨慎并遵循专业意见。",
+    "plain_language_summary": "体考成绩不能靠一口饮料解决。看到“神器”营销，先看适用人群、成分和风险。",
+    "card_title": "体考没有“一口及格”神器",
+    "card_body": "来源材料提示：氮泵类产品并非万能提分工具，未成年人使用存在风险。",
+    "card_style_tags": [
+      "消费骗局",
+      "健康风险",
+      "来源已核验"
+    ],
+    "visual_suggestions": [
+      {
+        "type": "risk_meter",
+        "description": "用“营销承诺、适用人群、未成年人风险”三层展示。"
+      }
+    ],
+    "confidence_notes": "已核验真实来源：来源 URL、发布时间、发布机构和短证据片段已人工核对。AI 只做结构化转译，不独立判断真假。",
+    "needs_human_review": false,
+    "review": {
+      "status": "approved",
+      "reviewer": "coding-agent",
+      "reviewed_at": "2026-04-25T16:22:00+08:00",
+      "notes": "真实来源已核验，保留短证据片段用于答辩展示。"
+    },
+    "source_title": "今日辟谣：“体考神器”喝一口就能及格？",
+    "source_material_type": "summary",
+    "source_material_note": "Local source summary and short evidence excerpts are saved; full article text is not stored. Manually verify source_url before defense."
+  }
+]

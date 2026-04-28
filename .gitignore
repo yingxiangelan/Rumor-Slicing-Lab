@@ -1,0 +1,12 @@
+data/runtime-store.json
+data/runtime-store.json.backup-*
+data/runtime-store.json.tmp
+artifacts/screenshots/
+.env
+!.env.example
+*.log
+*.err.log
+*.out.log
+.npm-cache/
+.DS_Store
+Thumbs.db

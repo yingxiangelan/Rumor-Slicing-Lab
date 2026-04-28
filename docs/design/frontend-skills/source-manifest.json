@@ -1,0 +1,49 @@
+{
+  "downloaded_at": "2026-04-25",
+  "purpose": "Local reference pack for future frontend redesign prompts. These files are references only and do not override AGENTS.md or Grounded Evidence Policy.",
+  "skills": [
+    {
+      "name": "frontend-design",
+      "repo": "anthropics/skills",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "raw_skill_url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+      "local_skill_path": "docs/design/frontend-skills/external/anthropic-frontend-design/SKILL.md",
+      "local_license_path": "docs/design/frontend-skills/external/anthropic-frontend-design/LICENSE.txt"
+    },
+    {
+      "name": "frontend-design-review",
+      "repo": "microsoft/skills",
+      "source_url": "https://github.com/microsoft/skills/tree/main/.github/skills/frontend-design-review",
+      "raw_skill_url": "https://raw.githubusercontent.com/microsoft/skills/main/.github/skills/frontend-design-review/SKILL.md",
+      "local_skill_path": "docs/design/frontend-skills/external/microsoft-frontend-design-review/SKILL.md",
+      "local_license_path": "docs/design/frontend-skills/external/microsoft-frontend-design-review/REPO_LICENSE"
+    }
+  ],
+  "frontend_references": [
+    {
+      "name": "shadcn/ui",
+      "url": "https://github.com/shadcn-ui/ui",
+      "role": "Component baseline, not final visual style"
+    },
+    {
+      "name": "Radix UI Primitives",
+      "url": "https://github.com/radix-ui/primitives",
+      "role": "Accessible primitive components"
+    },
+    {
+      "name": "TanStack Table",
+      "url": "https://github.com/TanStack/table",
+      "role": "Claim and evidence matrices"
+    },
+    {
+      "name": "Recharts",
+      "url": "https://github.com/recharts/recharts",
+      "role": "Lightweight quality and review statistics"
+    },
+    {
+      "name": "xyflow",
+      "url": "https://github.com/xyflow/xyflow",
+      "role": "Optional AI pipeline visualization"
+    }
+  ]
+}

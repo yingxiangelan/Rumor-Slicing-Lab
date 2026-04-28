@@ -1,0 +1,20 @@
+{
+  "title": "示例：某食物搭配说法需要核对来源",
+  "source_name": "示例权威平台名称",
+  "source_url": "https://example.org/authority-article",
+  "published_at": "2026-04-26",
+  "category": "food_safety",
+  "raw_text": "这里填写你整理的原文节选或摘要。不要复制整篇长文，只保留与证据有关的关键段落。",
+  "rumor_claim": "这里填写原文中回应的网传说法。",
+  "correct_statement": "这里填写权威文章中的正确说法，不能自己编。",
+  "evidence_points": [
+    {
+      "claim": "这条证据点说明了什么",
+      "source_excerpt": "这里填写原文中可追溯的证据片段。",
+      "source_location": "标题 / 第 2 段 / 人工备注",
+      "support_level": "medium"
+    }
+  ],
+  "contributor": "填写整理人姓名或组内昵称",
+  "contributor_notes": "填写来源核对情况、疑问点或需要审核员注意的地方。"
+}

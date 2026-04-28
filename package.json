@@ -1,0 +1,22 @@
+{
+  "name": "rumor-slice-lab-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node test/mvp.test.mjs",
+    "setup:check": "node scripts/check-environment.mjs",
+    "verify:demo": "node scripts/verify-demo-ready.mjs",
+    "verify:browser": "node scripts/verify-browser-smoke.mjs",
+    "verify:pending-article": "node scripts/verify-pending-article-evidence-flow.mjs",
+    "import:contributed": "node scripts/import-contributed-cases.mjs",
+    "verify:contributed-case": "node scripts/verify-contributed-case.mjs",
+    "verify:all": "npm.cmd run setup:check && npm.cmd test && npm.cmd run verify:demo",
+    "seed:demo": "node scripts/seed-demo-runtime.mjs",
+    "clean:demo": "node scripts/seed-demo-runtime.mjs --clean"
+  }
+}
